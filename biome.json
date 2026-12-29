@@ -1,0 +1,10 @@
+{
+  "linter": {
+    "rules": {
+      "preset": "none",
+      "suspicious": {
+        "noCommentText": "on"
+      }
+    }
+  }
+}
